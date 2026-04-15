@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Lexend', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #e2e8f0;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1 {
+    color: #7dd3fc;
+    text-shadow: 0 0 10px rgba(125,211,252,0.6);
+}
+
+.top-bar {
+    margin: 20px 0;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: white;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus {
+    box-shadow: 0 0  10px rgba(125,211,252,0.6);
+    border: 1px solid rgba(125,211,252,0.6)
+
+}
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #7dd3fc;
+    background: transparent;
+    color: #7dd3fc;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #7dd3fc;
+    color: black;
+}
+
+#search {
+    width: 60%;
+    margin-bottom: 20px;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: rgba(20,30,50,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #1e293b;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 0 20px rgba(125,211,252,0.3);
+}
+
+.card img {
+    width: 32px;
+    height: 32px;
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+.delete {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    color: #ef4444;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 1px solid #1e293b;
+    background: rgba(20, 30, 50, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.footer p {
+    margin-bottom: 10px;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: #7dd3fc;
+    text-decoration: none;
+    transition: 0.3s ease;
+
+}
+
+.footer-links a:hover {
+    color: white;
+    text-shadow: 0 0 8px rgba(125, 211, 255, 0.8);
+}
